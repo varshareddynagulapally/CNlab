@@ -1,0 +1,168 @@
+C:\Users\varsh>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2401:4900:60d5:7fb9:f72f:a321:f8f2:d019
+   Temporary IPv6 Address. . . . . . : 2401:4900:60d5:7fb9:40d8:f4c9:fe92:1369
+   Link-local IPv6 Address . . . . . : fe80::ea6a:9f6:b335:4143%18
+   IPv4 Address. . . . . . . . . . . : 10.118.23.131
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::d846:9eff:fe95:88bc%18
+                                       10.118.23.46
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::ee92:d66d:e087:6c31%40
+   IPv4 Address. . . . . . . . . . . : 172.20.96.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+C:\Users\varsh>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-5BI7CJ3R
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : FA-54-F6-14-DD-10
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : FA-54-F6-14-CD-00
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : MediaTek Wi-Fi 6E MT7902 Wireless LAN Card
+   Physical Address. . . . . . . . . : F8-54-F6-14-FD-30
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2401:4900:60d5:7fb9:f72f:a321:f8f2:d019(Preferred)
+   Temporary IPv6 Address. . . . . . : 2401:4900:60d5:7fb9:40d8:f4c9:fe92:1369(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::ea6a:9f6:b335:4143%18(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.118.23.131(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Friday, December 18, 2026 10:08:29 AM
+   Lease Expires . . . . . . . . . . : Friday, December 18, 2026 12:08:47 PM
+   Default Gateway . . . . . . . . . : fe80::d846:9eff:fe95:88bc%18
+                                       10.118.23.46
+   DHCP Server . . . . . . . . . . . : 10.118.23.46
+   DHCPv6 IAID . . . . . . . . . . . : 184046838
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-77-91-30-F8-54-F6-14-FD-30
+   DNS Servers . . . . . . . . . . . : 10.118.23.46
+                                       2401:4900:60d5:7fb9::eb
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-0E-2F-4B
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::ee92:d66d:e087:6c31%40(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.20.96.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 671094109
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-77-91-30-F8-54-F6-14-FD-30
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\varsh>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\varsh>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\varsh>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Request timed out.
+Reply from 8.8.8.8: bytes=32 time=65ms TTL=115
+Request timed out.
+Request timed out.
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 1, Lost = 3 (75% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 65ms, Maximum = 65ms, Average = 65ms
+
+C:\Users\varsh>nslookup google.com
+Server:  UnKnown
+Address:  10.118.23.46
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:82f::200e
+          172.217.24.110
+
+
+C:\Users\varsh>tracert google.com
+
+Tracing route to google.com [2404:6800:4007:82f::200e]
+over a maximum of 30 hops:
+
+  1     4 ms    10 ms     4 ms  2401:4900:60d5:7fb9::eb
+  2     *        *        *     Request timed out.
+  3     *      138 ms   123 ms  2401:4900:0:7e6::1
+  4    40 ms    69 ms   185 ms  2401:4900:d0:4600::2d3
+  5   114 ms    77 ms    68 ms  2401:4900:0:6f8::11
+  6     *       57 ms   218 ms  2404:a800:3a00:201::d5
+  7     *        *        *     Request timed out.
+  8   188 ms    73 ms    73 ms  pnmaaa-be-in-x0e.1e100.net [2404:6800:4007:82f::200e]
+
+Trace complete.
+
+C:\Users\varsh>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+F8-54-F6-14-FD-30   \Device\Tcpip_{E2672CA1-8F5E-4D59-9835-E215D123C636}
